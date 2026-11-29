@@ -1,6 +1,13 @@
-### Version 6.6.3 (25-11-2026)
-##### <li class="green-text" style="margin-left: 40px;">Performance improvements.</li>
-##### <li class="green-text" style="margin-left: 40px;">Libraries and Security updates.</li>
+### Version 6.6.3 (29-11-2026)
+##### <li class="green-text">Introduced an additional layer of encrypted communication between the application and the database server.</li>
+##### <li class="green-text">Enhanced database authentication and access security.</li>
+##### <li class="green-text">Improved protection against unauthorized external access and emerging cybersecurity threats.</li>
+##### <li class="green-text">Enhanced secure remote configuration and credential management.</li>
+##### <li class="green-text">Updated third-party software components to address known security vulnerabilities.</li>
+
+#### Update Recommendation
+
+##### This release is primarily focused on security and infrastructure improvements while preserving existing business functionality and workflows.
 
 ---
 
@@ -8,10 +15,10 @@
 
 ## <p class="red-text">Security & Maintenance Update</p>
 
-##### <li class="green-text" style="margin-left: 40px;">Enhanced SQL Server connection security and authentication management.</li>
-##### <li class="green-text" style="margin-left: 40px;">Improved secure remote database configuration handling.</li>
-##### <li class="green-text" style="margin-left: 40px;">Updated application dependencies to address known security vulnerabilities.</li>
-##### <li class="green-text" style="margin-left: 40px;">General security, stability and reliability improvements.</li>
+##### <li class="green-text">Enhanced SQL Server connection security and authentication management.</li>
+##### <li class="green-text">Improved secure remote database configuration handling.</li>
+##### <li class="green-text">Updated application dependencies to address known security vulnerabilities.</li>
+##### <li class="green-text">General security, stability and reliability improvements.</li>
 
 #### <p class="red-text">All users are strongly encouraged to install this update to ensure continued secure and reliable operation.</p>
 
