@@ -5,9 +5,7 @@
 ##### <li class="green-text">Enhanced secure remote configuration and credential management.</li>
 ##### <li class="green-text">Updated third-party software components to address known security vulnerabilities.</li>
 
-#### Update Recommendation
-
-##### This release is primarily focused on security and infrastructure improvements while preserving existing business functionality and workflows.
+#### This release is primarily focused on security and infrastructure improvements while preserving existing business functionality and workflows.
 
 ---
 
