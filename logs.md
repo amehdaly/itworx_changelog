@@ -6,13 +6,13 @@
 ##### <li class="green-text">Added application settings import and export for easier configuration backup and migration.</li>
 ##### <li class="green-text">Simplified access to application settings directly from the login screen, particularly when experiencing database connection issues.</li>
 
-## <p class="red-text">Important Notice for Existing Users</p>
+### <p class="red-text">Important Notice for Existing Users</p>
 
 #### If you experience difficulties connecting to the server because your application has not yet migrated to the new secure connection infrastructure, please follow these simple steps:
 
-#### 1. Accept the prompt to open the application settings when requested.
-#### 2. From the login screen, select **Help → Check for Updates**.
-#### 3. Download and install the latest release.
+##### 1. Accept the prompt to open the application settings when requested.
+##### 2. From the login screen, select **Help → Check for Updates**.
+##### 3. Download and install the latest release.
 
 #### Once installed, the application will automatically migrate your existing connection settings to the new secure infrastructure and restore server connectivity.
 
