@@ -1,3 +1,25 @@
+### Version 6.6.4 (01-12-2026)
+
+##### <li class="green-text">Improved connection stability with better automatic recovery from network interruptions.</li>
+##### <li class="green-text">Improved background service reliability, including automatic startup after installation.</li>
+##### <li class="green-text">Added new system tray controls for easier background service management.</li>
+##### <li class="green-text">Added application settings import and export for easier configuration backup and migration.</li>
+##### <li class="green-text">Simplified access to application settings directly from the login screen, particularly when experiencing database connection issues.</li>
+
+## <p class="red-text">Important Notice for Existing Users</p>
+
+#### If you experience difficulties connecting to the server because your application has not yet migrated to the new secure connection infrastructure, please follow these simple steps:
+
+#### 1. Accept the prompt to open the application settings when requested.
+#### 2. From the login screen, select **Help → Check for Updates**.
+#### 3. Download and install the latest release.
+
+#### Once installed, the application will automatically migrate your existing connection settings to the new secure infrastructure and restore server connectivity.
+
+#### <p class="green-text">No manual configuration or technical intervention is required.</p>
+
+---
+
 ### Version 6.6.3 (29-11-2026)
 ##### <li class="green-text">Introduced an additional layer of encrypted communication between the application and the database server.</li>
 ##### <li class="green-text">Enhanced database authentication and access security.</li>
