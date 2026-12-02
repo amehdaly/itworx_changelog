@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+cd -- "$script_dir"
+
 repo_root=$(git rev-parse --show-toplevel)
-cd "$repo_root"
+cd -- "$repo_root"
 
 git add --all
 
